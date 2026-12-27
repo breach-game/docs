@@ -9,7 +9,7 @@
 
 Design documentation for [BREACH](https://github.com/breach-game/breach), a cybersecurity thriller that runs in your browser: you attack a fictional AI startup under contract, then replay every step as the defender.
 
-**Play:** https://breach-game.github.io/breach/ · **Code:** [breach-game/breach](https://github.com/breach-game/breach) · **Community missions:** [breach-game/packs](https://github.com/breach-game/packs)
+**Play:** https://breach.insertnocoin.eu/ · **Code:** [breach-game/breach](https://github.com/breach-game/breach) · **Community missions:** [breach-game/packs](https://github.com/breach-game/packs)
 
 Most documents were first written in French. Each one now has an English translation next to it; the French original stays the reference.
 
